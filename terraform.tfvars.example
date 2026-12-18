@@ -1,0 +1,17 @@
+project_prefix           = "my-agentcore"
+iam_role_arn             = "arn:aws:iam::123456789012:role/corporate-managed-role"
+vpc_security_group_ids   = ["sg-0123456789abcdef0"]
+subnet_ids               = ["subnet-0123456789abcdef0"]
+runtimes = {
+  my_runtime = {
+    source_type            = "CODE"
+    code_source_path       = null
+    code_runtime           = "python3.11"
+    code_entry_point       = "main.handler"
+    execution_network_mode = "PUBLIC"
+    create_endpoint        = false
+    description            = "Example runtime description"
+    environment_variables  = {}
+    tags                   = {}
+  }
+}
